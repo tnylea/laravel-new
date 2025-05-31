@@ -164,6 +164,11 @@
             "title": "Nuxt UI Starter",
             "package": "stursby/nuxt-ui-starter",
             "repo": "stursby/nuxt-ui-starter"
+        },
+        {
+            "title": "Laravel + PrimeVue Starter Kit",
+            "package": "connora/laravel-primevue-starter-kit",
+            "repo": "connorabbas/laravel-primevue-starter-kit"
         }
     ]
 }
