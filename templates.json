@@ -164,6 +164,11 @@
             "title": "Nuxt UI Starter",
             "package": "stursby/nuxt-ui-starter",
             "repo": "stursby/nuxt-ui-starter"
+        },
+        {
+            "title": "JSON:API Starter",
+            "package": "t73biz/json-api-starter-kit",
+            "repo": "t73biz/json-api-starter-kit"
         }
     ]
 }
