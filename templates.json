@@ -164,6 +164,11 @@
             "title": "Nuxt UI Starter",
             "package": "stursby/nuxt-ui-starter",
             "repo": "stursby/nuxt-ui-starter"
-        }
+        },
+        {
+            "title": "Simple Tall starter kit",
+            "package": "bestmomo/simple-tall-starter",
+            "repo": "bestmomo/simple-tall-starter"
+        }        
     ]
 }
